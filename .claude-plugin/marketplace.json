@@ -1,0 +1,13 @@
+{
+  "name": "sqlserver-crud-marketplace",
+  "owner": {
+    "name": "Local"
+  },
+  "plugins": [
+    {
+      "name": "sqlserver-crud",
+      "source": "./plugins/sqlserver-crud",
+      "description": "Design a Microsoft SQL Server database and generate T-SQL CRUD scripts to run in SQL Server Management Studio (SSMS)."
+    }
+  ]
+}

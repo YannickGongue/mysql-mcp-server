@@ -1,0 +1,6 @@
+{
+  "name": "sqlserver-crud",
+  "version": "1.0.0",
+  "description": "Design a Microsoft SQL Server database and generate T-SQL scripts (tables, CRUD stored procedures, sample data, tests) to run in SQL Server Management Studio.",
+  "keywords": ["sql-server", "ssms", "t-sql", "crud", "database"]
+}
